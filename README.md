@@ -19,7 +19,7 @@
 
 ### 🛠️ Tech Stack
 
-![My Skills](https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,firebase,mongodb,tailwind,vercel,github,figma)
+![My Skills](https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,firebase,mongodb,tailwind,vercel,github)
 
 ---
 
@@ -46,5 +46,6 @@
 
 ### 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/your-link-here/)  
-[![Twitter](https://img.shields.io/badge/Twitter-black?style=for-the-badge&logo=twitter)](https://x.com/vighnesh_EXE)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/feed/)  
+[![Instagram](https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram)](https://www.instagram.com/counterr.exe/)
+  
